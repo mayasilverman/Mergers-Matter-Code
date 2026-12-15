@@ -1,3 +1,5 @@
+# Figure B.1
+
 import halo_analysis as halo
 import utilities as ut
 import gizmo_analysis as gizmo
