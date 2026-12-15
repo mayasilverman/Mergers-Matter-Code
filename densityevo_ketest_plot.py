@@ -1,3 +1,5 @@
+# Figure A.1
+
 import matplotlib
 matplotlib.use('Agg')
 from matplotlib import pyplot as plt
