@@ -1,0 +1,1 @@
+# parameters from analytic model: r_0 characteristic radius for cored density profile [kpc], density of the core at inner most radius [Msolar]
