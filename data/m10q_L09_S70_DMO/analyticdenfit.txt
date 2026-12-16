@@ -1,0 +1,1 @@
+# scale factor, tage, rho_0 [Msolar/kpc^3], r_0 [kpc], rcore [kpc], 1D velocity dispersion within rcore [km/s], reduced chi^2 of fit, core center of mass wrt host center x, y, z [kpc]

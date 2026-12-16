@@ -1,0 +1,1 @@
+# scale factor, tage, average density within rc = radius where density falls to half central density [Msolar/kpc^3], core velocity dispersion/sqrt(3) [km/s], number of particles within rc, core radius (rc) [kpc], density in shell at rc, number of particles to calculate density in shell, mean velociy [km/s], radial velocity dispersion [km/s]
